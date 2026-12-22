@@ -1,0 +1,5 @@
+numpy>=2.0,<3.0
+pandas>=2.2,<4.0
+scikit-learn>=1.5,<2.0
+joblib>=1.4,<2.0
+PyYAML>=6.0,<7.0

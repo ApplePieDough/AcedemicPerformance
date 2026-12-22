@@ -1,0 +1,17 @@
+data:
+  raw_path: data/raw/student-mat.csv
+  sep: ";"
+  target_score: G3
+  pass_threshold: 10
+  leakage_cols:
+    - G1
+    - G2
+
+split:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+
+artifacts:
+  score_model_path: artifacts/score_regressor.joblib
+  grad_model_path: artifacts/grad_classifier.joblib
